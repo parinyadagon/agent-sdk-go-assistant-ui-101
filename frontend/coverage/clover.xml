@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1775652515465" clover="3.2.0">
+  <project timestamp="1775652515466" name="All files">
+    <metrics statements="94" coveredstatements="89" conditionals="86" coveredconditionals="74" methods="9" coveredmethods="7" elements="189" coveredelements="170" complexity="0" loc="94" ncloc="94" packages="1" files="1" classes="1"/>
+    <file name="use-go-agent-runtime.ts" path="C:\Users\Parinya\Documents\Software\dev\AI\AGENT-AI\go\agent-sdk-go-101\frontend\lib\use-go-agent-runtime.ts">
+      <metrics statements="94" coveredstatements="89" conditionals="86" coveredconditionals="74" methods="9" coveredmethods="7"/>
+      <line num="1" count="1" type="stmt"/>
+      <line num="20" count="28" type="stmt"/>
+      <line num="21" count="28" type="cond" truecount="2" falsecount="0"/>
+      <line num="22" count="27" type="stmt"/>
+      <line num="23" count="27" type="stmt"/>
+      <line num="24" count="27" type="stmt"/>
+      <line num="29" count="18" type="stmt"/>
+      <line num="30" count="18" type="stmt"/>
+      <line num="32" count="2" type="stmt"/>
+      <line num="37" count="28" type="stmt"/>
+      <line num="39" count="28" type="stmt"/>
+      <line num="40" count="28" type="cond" truecount="2" falsecount="0"/>
+      <line num="42" count="27" type="stmt"/>
+      <line num="43" count="27" type="cond" truecount="4" falsecount="0"/>
+      <line num="45" count="28" type="stmt"/>
+      <line num="58" count="27" type="cond" truecount="2" falsecount="0"/>
+      <line num="59" count="1" type="stmt"/>
+      <line num="62" count="26" type="cond" truecount="2" falsecount="0"/>
+      <line num="63" count="1" type="stmt"/>
+      <line num="66" count="25" type="stmt"/>
+      <line num="67" count="25" type="stmt"/>
+      <line num="69" count="25" type="stmt"/>
+      <line num="70" count="25" type="stmt"/>
+      <line num="71" count="25" type="stmt"/>
+      <line num="72" count="25" type="stmt"/>
+      <line num="73" count="25" type="stmt"/>
+      <line num="74" count="25" type="stmt"/>
+      <line num="76" count="25" type="stmt"/>
+      <line num="77" count="25" type="stmt"/>
+      <line num="78" count="60" type="stmt"/>
+      <line num="79" count="59" type="cond" truecount="2" falsecount="0"/>
+      <line num="81" count="35" type="stmt"/>
+      <line num="82" count="35" type="stmt"/>
+      <line num="83" count="35" type="cond" truecount="1" falsecount="1"/>
+      <line num="85" count="60" type="stmt"/>
+      <line num="86" count="105" type="cond" truecount="2" falsecount="0"/>
+      <line num="87" count="35" type="stmt"/>
+      <line num="88" count="70" type="cond" truecount="4" falsecount="0"/>
+      <line num="89" count="35" type="stmt"/>
+      <line num="90" count="35" type="stmt"/>
+      <line num="92" count="35" type="cond" truecount="4" falsecount="0"/>
+      <line num="93" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="94" count="7" type="stmt"/>
+      <line num="95" count="7" type="stmt"/>
+      <line num="97" count="8" type="stmt"/>
+      <line num="101" count="8" type="stmt"/>
+      <line num="102" count="26" type="cond" truecount="5" falsecount="0"/>
+      <line num="103" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="104" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="105" count="4" type="stmt"/>
+      <line num="106" count="4" type="stmt"/>
+      <line num="108" count="5" type="stmt"/>
+      <line num="112" count="5" type="stmt"/>
+      <line num="113" count="5" type="stmt"/>
+      <line num="114" count="21" type="cond" truecount="4" falsecount="0"/>
+      <line num="115" count="11" type="stmt"/>
+      <line num="116" count="11" type="cond" truecount="2" falsecount="0"/>
+      <line num="117" count="11" type="cond" truecount="2" falsecount="0"/>
+      <line num="118" count="10" type="cond" truecount="1" falsecount="1"/>
+      <line num="120" count="10" type="stmt"/>
+      <line num="121" count="10" type="stmt"/>
+      <line num="128" count="10" type="stmt"/>
+      <line num="130" count="10" type="cond" truecount="4" falsecount="0"/>
+      <line num="131" count="2" type="stmt"/>
+      <line num="132" count="2" type="cond" truecount="1" falsecount="1"/>
+      <line num="133" count="2" type="stmt"/>
+      <line num="134" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="135" count="1" type="stmt"/>
+      <line num="136" count="1" type="stmt"/>
+      <line num="140" count="1" type="stmt"/>
+      <line num="142" count="8" type="cond" truecount="4" falsecount="0"/>
+      <line num="143" count="7" type="stmt"/>
+      <line num="144" count="7" type="cond" truecount="1" falsecount="1"/>
+      <line num="145" count="7" type="stmt"/>
+      <line num="146" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="148" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="150" count="1" type="stmt"/>
+      <line num="151" count="1" type="stmt"/>
+      <line num="152" count="1" type="stmt"/>
+      <line num="160" count="7" type="stmt"/>
+      <line num="161" count="7" type="stmt"/>
+      <line num="162" count="7" type="stmt"/>
+      <line num="167" count="7" type="stmt"/>
+      <line num="168" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="169" count="1" type="cond" truecount="3" falsecount="1"/>
+      <line num="170" count="1" type="stmt"/>
+      <line num="175" count="35" type="stmt"/>
+      <line num="180" count="1" type="cond" truecount="3" falsecount="1"/>
+      <line num="181" count="0" type="stmt"/>
+      <line num="183" count="25" type="stmt"/>
+      <line num="201" count="0" type="stmt"/>
+      <line num="202" count="0" type="stmt"/>
+      <line num="204" count="0" type="stmt"/>
+      <line num="205" count="0" type="stmt"/>
+    </file>
+  </project>
+</coverage>
